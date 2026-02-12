@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Home | E-Commerce Platform</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;600;700&display=swap" rel="stylesheet">
+</head>
+
+<body>
+    <nav>
+        <div class="logo">E store</div>
+        <div class="nav-links">
+            <a href="index.html">Home</a>
+            <a href="#">Products</a>
+            <div class="cart-icon" id="cartTrigger">
+                <a href="#">Cart</a>
+                <span id="cartCount" class="cart-count">0</span>
+            </div>
+            <div id="authLinks">
+                <a href="login.html">Login</a>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Cart Drawer -->
+    <div id="cartDrawer" class="cart-drawer">
+        <div class="cart-header">
+            <h3>Your Cart</h3>
+            <button id="closeCart" class="close-btn">&times;</button>
+        </div>
+        <div id="cartItems" class="cart-items-list">
+            <!-- Cart items will be loaded here -->
+        </div>
+        <div class="cart-footer">
+            <div class="cart-total">
+                <span>Total:</span>
+                <span id="totalPrice">$0.00</span>
+            </div>
+            <button id="checkoutBtn" class="checkout-btn">Checkout Now</button>
+        </div>
+    </div>
+    <div id="overlay" class="overlay"></div>
+
+    <main class="main-content">
+        <section class="hero">
+            <h2>Discover Modern Essentials</h2>
+            <p>Explore our curated collection of high-quality products designed for your lifestyle.</p>
+        </section>
+
+        <div id="productGrid" class="product-grid">
+            <!-- Products will be loaded here -->
+            <div class="message">Loading products...</div>
+        </div>
+    </main>
+
+    <script type="module" src="home.js"></script>
+</body>
+
+</html>

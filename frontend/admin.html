@@ -1,0 +1,148 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Admin Panel | E store</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;600&display=swap" rel="stylesheet">
+    <style>
+        .admin-grid {
+            display: grid;
+            grid-template-columns: 1fr 2fr;
+            gap: 40px;
+        }
+
+        .form-card {
+            position: sticky;
+            top: 120px;
+        }
+
+        .product-table {
+            width: 100%;
+            border-collapse: collapse;
+            margin-top: 20px;
+        }
+
+        .product-table th,
+        .product-table td {
+            text-align: left;
+            padding: 15px;
+            border-bottom: 1px solid rgba(255, 255, 255, 0.05);
+        }
+
+        .product-table th {
+            color: var(--text-muted);
+            font-weight: 500;
+            font-size: 0.9rem;
+        }
+
+        .action-btns {
+            display: flex;
+            gap: 10px;
+        }
+
+        .btn-small {
+            padding: 6px 12px;
+            border-radius: 8px;
+            font-size: 0.85rem;
+            cursor: pointer;
+            border: none;
+        }
+
+        .btn-edit {
+            background: var(--primary);
+            color: white;
+        }
+
+        .btn-delete {
+            background: var(--error);
+            color: white;
+        }
+    </style>
+</head>
+
+<body>
+    <nav>
+        <div class="logo">E store <span
+                style="font-size: 0.8rem; vertical-align: middle; background: var(--primary); padding: 2px 8px; border-radius: 10px; margin-left: 10px;">Admin</span>
+        </div>
+        <div class="nav-links">
+            <a href="index.html">View Store</a>
+            <a href="profile.html">Profile</a>
+        </div>
+    </nav>
+
+    <main class="main-content">
+        <div class="admin-grid">
+            <!-- Add/Edit Form -->
+            <div class="form-card">
+                <div class="login-card" style="width: 100%; max-width: 100%;">
+                    <h3 id="formTitle">Add New Product</h3>
+                    <p id="formSubtitle" style="color: var(--text-muted); font-size: 0.9rem; margin-bottom: 20px;">Enter
+                        product details below</p>
+
+                    <form id="productForm">
+                        <input type="hidden" id="productId">
+                        <div class="form-group">
+                            <label>Product Name</label>
+                            <input type="text" id="name" required>
+                        </div>
+                        <div class="form-group">
+                            <label>Description</label>
+                            <input type="text" id="description" required>
+                        </div>
+                        <div class="form-group">
+                            <label>Price ($)</label>
+                            <input type="number" step="0.01" id="price" required>
+                        </div>
+                        <div class="form-group">
+                            <label>Stock</label>
+                            <input type="number" id="stock" required>
+                        </div>
+                        <div class="form-group">
+                            <label>Category</label>
+                            <input type="text" id="category" required>
+                        </div>
+                        <div class="form-group">
+                            <label>Product Image</label>
+                            <input type="file" id="image" accept="image/*">
+                        </div>
+                        <button type="submit" id="saveBtn">Save Product</button>
+                        <button type="button" id="cancelBtn"
+                            style="background: transparent; border: 1px solid var(--input-border); margin-top: 10px; display: none;">Cancel
+                            Edit</button>
+                    </form>
+                    <div id="message" class="message"></div>
+                </div>
+            </div>
+
+            <!-- Product List -->
+            <div>
+                <div class="login-card" style="width: 100%; max-width: 100%;">
+                    <h3>Inventory Management</h3>
+                    <table class="product-table">
+                        <thead>
+                            <tr>
+                                <th>Product</th>
+                                <th>Stocks</th>
+                                <th>Price</th>
+                                <th>Actions</th>
+                            </tr>
+                        </thead>
+                        <tbody id="adminProductList">
+                            <!-- Items will be loaded here -->
+                        </tbody>
+                    </table>
+                </div>
+            </div>
+        </div>
+    </main>
+
+    <script type="module" src="admin.js"></script>
+</body>
+
+</html>

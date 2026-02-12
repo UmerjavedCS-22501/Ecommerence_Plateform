@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Profile | E store</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;600&display=swap" rel="stylesheet">
+</head>
+
+<body>
+    <nav>
+        <div class="logo">E store</div>
+        <div class="nav-links">
+            <a href="index.html">Home</a>
+            <a href="#" id="logoutLink" style="color: var(--error);">Logout</a>
+        </div>
+    </nav>
+
+    <main class="main-content">
+        <div class="container" style="max-width: 600px;">
+            <div class="login-card" style="width: 100%; max-width: 100%;">
+                <div class="brand">
+                    <h1>My Profile</h1>
+                    <p>Your account information</p>
+                </div>
+
+                <div id="profileInfo" class="message">Loading user info...</div>
+
+                <div id="adminPanelLink" style="display: none; margin-top: 30px; text-align: center;">
+                    <hr style="border: 0; border-top: 1px solid rgba(255,255,255,0.1); margin-bottom: 20px;">
+                    <p style="margin-bottom: 15px; color: var(--text-muted);">You have administrative access</p>
+                    <a href="admin.html" class="checkout-btn" style="display: block; text-decoration: none;">Go to Admin
+                        Panel</a>
+                </div>
+            </div>
+        </div>
+    </main>
+
+    <script type="module" src="profile.js"></script>
+</body>
+
+</html>

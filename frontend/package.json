@@ -1,0 +1,17 @@
+{
+    "name": "ecommerce-frontend",
+    "version": "1.0.0",
+    "description": "Frontend for E-Commerce Platform",
+    "main": "index.html",
+    "scripts": {
+        "dev": "vite",
+        "build": "vite build",
+        "preview": "vite preview"
+    },
+    "keywords": [],
+    "author": "",
+    "license": "ISC",
+    "devDependencies": {
+        "vite": "^5.0.0"
+    }
+}
