@@ -1,10 +1,12 @@
 from datetime import datetime, timedelta
 from jose import jwt, JWTError
 from passlib.context import CryptContext
+from dotenv import load_dotenv
+load_dotenv()
 
 # Secret key (for dev purpose)
-SECRET_KEY = "supersecretkey"
-ALGORITHM = "HS256"
+SECRET_KEY = 'MY_SECRET_KEY'
+ALGORITHM = 'MY_ALGORITHIM'
 ACCESS_TOKEN_EXPIRE_MINUTES = 30
 
 pwd_context = CryptContext(schemes=["argon2"], deprecated="auto")
